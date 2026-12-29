@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "id": "northstar.alpine",
+  "name": "Альпийское сияние",
+  "version": "1.0.0",
+  "description": "Светлая мята на фоне тёмного елового леса. Добавляет одну палитру.",
+  "permissions": ["theme.palette"],
+  "contributions": {
+    "theme": {"accent":"#72E2AE","background":"#0C201D","foreground":"#EDFFF4"}
+  }
+}

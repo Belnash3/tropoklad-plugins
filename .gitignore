@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.dpapi
+*.key
+*.pem
+.env
+.venv/
+node_modules/
+quarantine/
+private/

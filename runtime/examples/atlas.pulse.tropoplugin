@@ -1,0 +1,12 @@
+{
+  "schema":1,
+  "id":"atlas.pulse",
+  "name":"Пульс станции",
+  "version":"1.0.0",
+  "description":"Виджеты общей загрузки CPU и памяти, ярлык файлового менеджера.",
+  "permissions":["panel.read_system","menu.register","launcher.open_app"],
+  "contributions":{
+    "panel":[{"label":"CPU","metric":"cpu"},{"label":"ОЗУ","metric":"memory"}],
+    "menu":[{"label":"Открыть файлы","action":{"type":"open_app","desktop_id":"org.xfce.Thunar.desktop"}}]
+  }
+}
