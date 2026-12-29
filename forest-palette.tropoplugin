@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "northstar.alpine",
+  "name": "Альпийский лес",
+  "version": "1.0.0",
+  "description": "Учебная палитра: мятный акцент на фоне ночного леса.",
+  "permissions": ["theme.palette"],
+  "contributions": {
+    "theme": {
+      "accent": "#92E6B4",
+      "background": "#10261E",
+      "foreground": "#E6F3E9"
+    }
+  }
+}
